@@ -1,1 +1,2 @@
-alert('Hey, it worked!');
+//alert('Hey, it worked!');
+console.log("first commit");
